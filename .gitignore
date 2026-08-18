@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+studia_ai_env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal biometric data / trained owner profile (do not publish)
+data/owner_freetext.csv
+data/owner_samples.csv
+data/test_*.csv
+live/owner_model.npz
